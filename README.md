@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0227-basic-calculator-ii) |
 | [0383-ransom-note](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0383-ransom-note) |
+| [0394-decode-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0678-valid-parenthesis-string) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0145-binary-tree-postorder-traversal) |
 | [0224-basic-calculator](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0227-basic-calculator-ii) |
+| [0394-decode-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0678-valid-parenthesis-string) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0143-reorder-list) |
 | [0224-basic-calculator](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0224-basic-calculator) |
+| [0394-decode-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0394-decode-string) |
 ## Design
 |  |
 | ------- |
