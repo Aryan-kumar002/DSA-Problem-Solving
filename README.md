@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0227-basic-calculator-ii) |
 | [0383-ransom-note](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0383-ransom-note) |
+| [0402-remove-k-digits](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0856-score-of-parentheses) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0145-binary-tree-postorder-traversal) |
 | [0224-basic-calculator](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0227-basic-calculator-ii) |
+| [0402-remove-k-digits](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0682-baseball-game) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0496-next-greater-element-i) |
 ## Heap (Priority Queue)
 |  |
