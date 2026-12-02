@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0046-permutations](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0046-permutations) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0209-minimum-size-subarray-sum](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0209-minimum-size-subarray-sum) |
 | [0274-h-index](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0349-intersection-of-two-arrays) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0067-add-binary) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0227-basic-calculator-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/Aryan-kumar002/DSA-Problem-Solving/tree/master/0394-decode-string) |
